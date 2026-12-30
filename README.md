@@ -17,6 +17,12 @@ The project covers several programming constructs, including:
 - Simple Conditional IF with Block
 - Simple Looping with Conditional IF Block
 
+### Streamlit modes
+
+The Streamlit interface provides the four assignment categories.
+
+This is an educational PHP-like subset interpreter, not a complete PHP runtime. Programs must use constructs supported by the selected PLY grammar.
+
 ## Technologies
 
 - **Python**: Main programming language.
@@ -62,4 +68,4 @@ streamlit run app.py
 
 ## Project Status
 
-Under development.
+The Streamlit interface integrates the four existing PLY components and provides a combined-subset execution mode. The project remains an educational PHP-like interpreter rather than a full PHP implementation.

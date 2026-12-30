@@ -1,4 +1,5 @@
 import json
+import sys
 import ply.yacc as yacc
 from lexical_analyzer import tokens as lexer_tokens, tokenize, read_source
 
@@ -97,7 +98,7 @@ class TokenStream:
     def token(self):
         return next(self.iterator, None)
 
-parser = yacc.yacc(debug=False, write_tables=False)
+parser = yacc.yacc(module=sys.modules[__name__], debug=False, write_tables=False)
 
 def parse(token_list):
     return parser.parse(lexer=TokenStream(token_list))

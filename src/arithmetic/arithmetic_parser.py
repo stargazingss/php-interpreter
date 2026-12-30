@@ -1,6 +1,4 @@
-
-# Simple Arithmetic Expression - Parser
-
+import sys
 import ply.yacc as yacc
 from src.arithmetic.arithmetic_lexer import tokens
 
@@ -76,7 +74,7 @@ def p_error(p):
         raise SyntaxError("Syntax error at end of input")
 
 # Build parser
-parser = yacc.yacc()
+parser = yacc.yacc(module=sys.modules[__name__])
 
 # Fungsi untuk melakukan parsing
 def parse(source_code):

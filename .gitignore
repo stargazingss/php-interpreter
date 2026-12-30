@@ -1,6 +1,7 @@
 # Virtual Environment
 .venv/
 venv/
+venv_php_interpreter/
 
 # Python Cache
 __pycache__/
